@@ -46,7 +46,7 @@ const HomePage = () => {
       <header className="top-navbar">
         <div className="nav-content">
           <div className="logo-section">
-            <img src="/images/logo.svg" alt="Social Cues Learning Logo" className="logo-icon" />
+            <img src={`${import.meta.env.BASE_URL}images/logo.svg`} alt="Social Cues Learning Logo" className="logo-icon" />
             <h2 className="site-title">Social Cues Learning</h2>
           </div>
           <div className="nav-links">
@@ -91,7 +91,7 @@ const HomePage = () => {
           {/* Hero Section */}
           <div className="hero-section">
             <div className="hero-image">
-              <img src="/images/hero-children.svg" alt="Illustration of diverse children learning social skills together" />
+              <img src={`${import.meta.env.BASE_URL}images/hero-children.svg`} alt="Illustration of diverse children learning social skills together" />
             </div>
             <div className="hero-content">
               <h1 className="hero-title">

@@ -1,4 +1,4 @@
-import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+import { HashRouter as Router, Routes, Route } from 'react-router-dom';
 import { AccessibilityProvider } from './contexts/AccessibilityContext';
 import Navbar from './components/common/Navbar';
 import HomePage from './components/pages/HomePage';
@@ -16,7 +16,7 @@ import './App.css';
 function App() {
   return (
     <AccessibilityProvider>
-      <Router basename="/FullStack">
+      <Router>
         <div className="app">
           <Navbar />
           <Routes>
