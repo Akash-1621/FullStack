@@ -16,7 +16,7 @@ import './App.css';
 function App() {
   return (
     <AccessibilityProvider>
-      <Router>
+      <Router basename="/FullStack">
         <div className="app">
           <Navbar />
           <Routes>
