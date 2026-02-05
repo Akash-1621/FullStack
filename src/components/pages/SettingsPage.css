@@ -1,0 +1,111 @@
+.settings-page {
+  min-height: 100vh;
+  padding: 2rem;
+  background: var(--bg-color);
+}
+
+.settings-container {
+  max-width: 800px;
+  margin: 2rem auto;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.setting-group {
+  background: var(--card-bg);
+  border: 3px solid var(--border-color);
+  border-radius: 16px;
+  padding: 2rem;
+}
+
+.setting-group h2 {
+  font-size: 1.6rem;
+  color: var(--text-color);
+  margin: 0 0 0.5rem 0;
+}
+
+.setting-desc {
+  font-size: 1.1rem;
+  color: var(--text-secondary);
+  margin: 0 0 1.5rem 0;
+}
+
+.button-group {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.setting-btn {
+  padding: 1rem 2rem;
+  font-size: 1.2rem;
+  background: var(--bg-color);
+  border: 3px solid var(--border-color);
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s;
+  color: var(--text-color);
+  flex: 1;
+  min-width: 120px;
+}
+
+.setting-btn:hover {
+  transform: translateY(-2px);
+  border-color: var(--primary-color);
+}
+
+.setting-btn.active {
+  background: var(--primary-color);
+  color: white;
+  border-color: var(--primary-color);
+}
+
+.tips-section {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: var(--card-bg);
+  border: 3px solid #6BCB77;
+  border-radius: 16px;
+}
+
+.tips-section h3 {
+  font-size: 1.6rem;
+  color: var(--text-color);
+  margin: 0 0 1rem 0;
+}
+
+.tips-section ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.tips-section li {
+  font-size: 1.2rem;
+  color: var(--text-color);
+  padding: 0.5rem 0;
+  padding-left: 1.5rem;
+  position: relative;
+}
+
+.tips-section li::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  color: #6BCB77;
+  font-weight: bold;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .button-group {
+    flex-direction: column;
+  }
+  
+  .setting-btn {
+    width: 100%;
+  }
+}

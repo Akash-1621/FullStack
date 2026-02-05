@@ -1,0 +1,66 @@
+<svg width="800" height="600" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="800" height="600" fill="#f0e6d9"/>
+  
+  <!-- Decorative elements -->
+  <circle cx="100" cy="100" r="30" fill="#ffcba4" opacity="0.5"/>
+  <circle cx="700" cy="150" r="40" fill="#a8e6cf" opacity="0.5"/>
+  <circle cx="650" cy="500" r="35" fill="#ffd3b6" opacity="0.5"/>
+  
+  <!-- Title/Text placeholder -->
+  <rect x="250" y="150" width="300" height="40" rx="20" fill="#13ec5b" opacity="0.3"/>
+  <rect x="200" y="220" width="400" height="30" rx="15" fill="#13ec5b" opacity="0.2"/>
+  <rect x="225" y="270" width="350" height="30" rx="15" fill="#13ec5b" opacity="0.2"/>
+  
+  <!-- Child figures (simplified silhouettes) -->
+  <!-- Child 1 -->
+  <circle cx="200" cy="380" r="30" fill="#ffcba4"/>
+  <rect x="180" y="410" width="40" height="60" rx="10" fill="#a8e6cf"/>
+  <rect x="175" y="420" width="15" height="40" rx="5" fill="#ffcba4"/>
+  <rect x="210" y="420" width="15" height="40" rx="5" fill="#ffcba4"/>
+  
+  <!-- Child 2 -->
+  <circle cx="300" cy="370" r="32" fill="#d4a574"/>
+  <rect x="278" y="402" width="44" height="65" rx="10" fill="#ffd3b6"/>
+  <rect x="272" y="412" width="16" height="42" rx="5" fill="#d4a574"/>
+  <rect x="312" y="412" width="16" height="42" rx="5" fill="#d4a574"/>
+  
+  <!-- Child 3 -->
+  <circle cx="400" cy="360" r="35" fill="#8b6f47"/>
+  <rect x="375" y="395" width="50" height="70" rx="10" fill="#b8e6d5"/>
+  <rect x="368" y="405" width="18" height="45" rx="5" fill="#8b6f47"/>
+  <rect x="414" y="405" width="18" height="45" rx="5" fill="#8b6f47"/>
+  
+  <!-- Child 4 -->
+  <circle cx="500" cy="370" r="32" fill="#c9a687"/>
+  <rect x="478" y="402" width="44" height="65" rx="10" fill="#e6b89c"/>
+  <rect x="472" y="412" width="16" height="42" rx="5" fill="#c9a687"/>
+  <rect x="512" y="412" width="16" height="42" rx="5" fill="#c9a687"/>
+  
+  <!-- Child 5 -->
+  <circle cx="600" cy="380" r="30" fill="#f5d5a8"/>
+  <rect x="580" y="410" width="40" height="60" rx="10" fill="#ff9770"/>
+  <rect x="575" y="420" width="15" height="40" rx="5" fill="#f5d5a8"/>
+  <rect x="610" y="420" width="15" height="40" rx="5" fill="#f5d5a8"/>
+  
+  <!-- Happy expressions -->
+  <circle cx="195" cy="375" r="2" fill="#333"/>
+  <circle cx="205" cy="375" r="2" fill="#333"/>
+  <path d="M 192 388 Q 200 394 208 388" stroke="#333" stroke-width="2" fill="none"/>
+  
+  <circle cx="295" cy="365" r="2" fill="#333"/>
+  <circle cx="305" cy="365" r="2" fill="#333"/>
+  <path d="M 292 378 Q 300 384 308 378" stroke="#333" stroke-width="2" fill="none"/>
+  
+  <circle cx="395" cy="355" r="2" fill="#333"/>
+  <circle cx="405" cy="355" r="2" fill="#333"/>
+  <path d="M 392 368 Q 400 374 408 368" stroke="#333" stroke-width="2" fill="none"/>
+  
+  <circle cx="495" cy="365" r="2" fill="#333"/>
+  <circle cx="505" cy="365" r="2" fill="#333"/>
+  <path d="M 492 378 Q 500 384 508 378" stroke="#333" stroke-width="2" fill="none"/>
+  
+  <circle cx="595" cy="375" r="2" fill="#333"/>
+  <circle cx="605" cy="375" r="2" fill="#333"/>
+  <path d="M 592 388 Q 600 394 608 388" stroke="#333" stroke-width="2" fill="none"/>
+</svg>

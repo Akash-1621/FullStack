@@ -1,0 +1,155 @@
+/* CSS Variables for theming */
+:root {
+  font-family: 'Lexend', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  font-weight: 400;
+
+  /* Light theme colors */
+  --bg-color: #f6f8f6;
+  --card-bg: #FFFFFF;
+  --text-color: #111813;
+  --text-secondary: #61896f;
+  --primary-color: #13ec5b;
+  --secondary-color: #13ec5b;
+  --secondary-bg: #E8F5E9;
+  --border-color: #dbe6df;
+  --nav-bg: #FFFFFF;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Dark theme */
+[data-theme="dark"] {
+  --bg-color: #102216;
+  --card-bg: #1a2e1f;
+  --text-color: #FFFFFF;
+  --text-secondary: #a0c4ab;
+  --primary-color: #13ec5b;
+  --secondary-color: #13ec5b;
+  --secondary-bg: #1a2e1f;
+  --border-color: #2a3a2e;
+  --nav-bg: #102216;
+}
+
+/* High contrast theme */
+[data-theme="high-contrast"] {
+  --bg-color: #FFFFFF;
+  --card-bg: #FFFFFF;
+  --text-color: #000000;
+  --text-secondary: #000000;
+  --primary-color: #0000FF;
+  --secondary-color: #008000;
+  --secondary-bg: #FFFF00;
+  --border-color: #000000;
+  --nav-bg: #FFFFFF;
+}
+
+/* Font size variations */
+[data-font-size="small"] {
+  font-size: 14px;
+}
+
+[data-font-size="medium"] {
+  font-size: 16px;
+}
+
+[data-font-size="large"] {
+  font-size: 20px;
+}
+
+/* Animation speed control */
+[data-animation="off"] * {
+  animation: none !important;
+  transition: none !important;
+}
+
+[data-animation="slow"] * {
+  animation-duration: 2s !important;
+  transition-duration: 0.6s !important;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: var(--bg-color);
+  color: var(--text-color);
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: var(--text-color);
+  line-height: 1.2;
+}
+
+p {
+  line-height: 1.6;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+button:focus,
+button:focus-visible {
+  outline: 4px solid var(--primary-color);
+  outline-offset: 2px;
+}
+
+a {
+  color: var(--primary-color);
+  text-decoration: none;
+}
+
+a:focus,
+a:focus-visible {
+  outline: 4px solid var(--primary-color);
+  outline-offset: 2px;
+}
+
+/* Ensure proper spacing and readability */
+.page-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.page-header h1 {
+  font-size: 2.5rem;
+  color: var(--text-color);
+  margin-bottom: 0.5rem;
+}
+
+.page-header p {
+  font-size: 1.3rem;
+  color: var(--text-secondary);
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+/* Print styles */
+@media print {
+  body {
+    background: white;
+    color: black;
+  }
+}

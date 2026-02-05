@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Emotion Recognition Gallery</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#13ec5b",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#102216",
+                    },
+                    fontFamily: {
+                        "display": ["Lexend", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Lexend', sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<!-- TopNavBar -->
+<div class="px-4 md:px-20 lg:px-40 flex justify-center py-5 border-b border-solid border-slate-200 dark:border-slate-800 bg-white dark:bg-background-dark/50">
+<div class="layout-content-container flex flex-col max-w-[1200px] flex-1">
+<header class="flex items-center justify-between whitespace-nowrap">
+<div class="flex items-center gap-4">
+<div class="size-8 bg-primary rounded-lg flex items-center justify-center text-white">
+<span class="material-symbols-outlined">mood</span>
+</div>
+<h2 class="text-xl font-bold leading-tight tracking-tight">Emotion Gallery</h2>
+</div>
+<div class="flex flex-1 justify-end gap-8 items-center">
+<nav class="hidden md:flex items-center gap-9">
+<a class="text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">Home</a>
+<a class="text-sm font-medium leading-normal hover:text-primary transition-colors border-b-2 border-primary" href="#">Learning</a>
+<a class="text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">Games</a>
+<a class="text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">Progress</a>
+</nav>
+<div class="flex gap-2">
+<button class="flex cursor-pointer items-center justify-center rounded-xl h-10 bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 px-3 hover:bg-slate-200 dark:hover:bg-slate-700 transition-colors">
+<span class="material-symbols-outlined">settings</span>
+</button>
+<button class="flex cursor-pointer items-center justify-center rounded-xl h-10 bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 px-3 hover:bg-slate-200 dark:hover:bg-slate-700 transition-colors">
+<span class="material-symbols-outlined">volume_up</span>
+</button>
+</div>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10 border-2 border-primary" data-alt="User avatar profile picture" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAxO0lWiQGw4d_Sljb0yUJa0wRG21iOpLPY7hyLj414UtSiW5WDg0bxna8BYZEk7PjHgNdIRZa8d8vN2hoxDdYN7kETTV7mE2TwS14QcNgeFOR2A4B3rOqEHbueMbaMOElNMLbCaVVbAACrjrvFUI1JpgBcxZ9l1PjKN9K61mr0V9mLj4TfnYay5iUfiBucWh5CszlmflQqSVLHt8dziJsRb4PJQr0Bx4f78N5U0tqD0gjYqgW54qxkx-SJUjtzRPlnPXWVwqv9g5jx");'></div>
+</div>
+</header>
+</div>
+</div>
+<main class="px-4 md:px-20 lg:px-40 flex flex-1 justify-center py-8">
+<div class="layout-content-container flex flex-col max-w-[1200px] flex-1 gap-6">
+<!-- PageHeading -->
+<div class="flex flex-wrap justify-between items-end gap-3 p-4 bg-white dark:bg-slate-900 rounded-xl shadow-sm border border-slate-100 dark:border-slate-800">
+<div class="flex min-w-72 flex-col gap-2">
+<p class="text-4xl font-black leading-tight tracking-tight">How are we feeling?</p>
+<p class="text-slate-500 dark:text-slate-400 text-lg font-normal">Look at the faces below and click to learn about each emotion.</p>
+</div>
+<!-- ProgressBar Integration -->
+<div class="flex flex-col gap-2 min-w-[240px] bg-primary/5 p-4 rounded-lg border border-primary/20">
+<div class="flex gap-6 justify-between items-center">
+<p class="text-slate-800 dark:text-slate-200 text-sm font-bold uppercase tracking-wider">Today's Goal</p>
+<p class="text-primary text-sm font-bold">50%</p>
+</div>
+<div class="rounded-full bg-slate-200 dark:bg-slate-700 h-3 overflow-hidden">
+<div class="h-full rounded-full bg-primary" style="width: 50%;"></div>
+</div>
+<p class="text-slate-500 dark:text-slate-400 text-xs font-medium">2 of 4 emotions explored today</p>
+</div>
+</div>
+<!-- Emotion Card Grid (Structured 2x2 Layout) -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6 p-4">
+<!-- Emotion Card: Happy -->
+<div class="flex flex-col gap-4 p-6 rounded-xl border-4 border-white dark:border-slate-900 bg-white dark:bg-slate-900 shadow-md hover:border-primary transition-all group">
+<div class="grid grid-cols-2 gap-4">
+<div class="w-full aspect-square bg-cover bg-center rounded-lg shadow-inner" data-alt="Real photo of a child smiling happily" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBz0Ym1QrYgoaqDYFwvMfv03rj08eUT6Ue50YOt_a4U_pDG-10Mm5wOYccdFrYjw-JKra-O_yvt0upLSBMqDuhdz_IBNL9Q0_KSxwqRw5tggNi7gcyfgYpY-vMX27g-9GYVFGIDu8CXWR4Wd9dXLwKAR_u1xtEQ9Q0T84985s5LBjlHNPnuxG2FYIo2F3CKMb4HV3Us1qKLH13CFsctcCc05vTSeAr4b2tPEH4Ac8sm3qcaskEXP3w0BUUz9Ta5glm_1KusXrb26bc5");'></div>
+<div class="w-full aspect-square bg-primary/10 flex items-center justify-center rounded-lg border-2 border-dashed border-primary/30">
+<span class="material-symbols-outlined text-primary text-7xl">sentiment_very_satisfied</span>
+</div>
+</div>
+<div class="flex items-center justify-between">
+<div>
+<h3 class="text-2xl font-bold text-slate-900 dark:text-white">Happy</h3>
+<p class="text-slate-500 dark:text-slate-400 text-sm">Smiling mouth, bright eyes</p>
+</div>
+<button class="size-14 bg-primary text-white rounded-full flex items-center justify-center hover:scale-105 active:scale-95 transition-transform shadow-lg">
+<span class="material-symbols-outlined text-3xl">volume_up</span>
+</button>
+</div>
+<div class="bg-background-light dark:bg-background-dark p-4 rounded-lg mt-2 border border-slate-100 dark:border-slate-800">
+<p class="text-slate-700 dark:text-slate-300 font-medium italic">"I feel happy when I play with my friends."</p>
+</div>
+<button class="w-full py-3 bg-primary/10 text-primary font-bold rounded-lg border-2 border-primary/20 hover:bg-primary hover:text-white transition-all">
+                                How does this face feel?
+                            </button>
+</div>
+<!-- Emotion Card: Sad -->
+<div class="flex flex-col gap-4 p-6 rounded-xl border-4 border-white dark:border-slate-900 bg-white dark:bg-slate-900 shadow-md hover:border-primary transition-all group">
+<div class="grid grid-cols-2 gap-4">
+<div class="w-full aspect-square bg-cover bg-center rounded-lg shadow-inner" data-alt="Real photo of a child looking sad" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAEh25beE7Ub_Qs9mn66sVHTKqWJZn8JEsNKJnU5dYV6EfP0qEBDmldMYwgoA-zOHwtptKnVmy11KEV5fL8wsekmPOFLaWTt4M8PN6w42A24eMLMk7c4pdBvWr9A0fkQZl9mbA9mviUtB_6NvC4zg34yprqA_LLgz5GtdJZ_nrlKbDu9f1kk-_WfOd9rV-tkzPwdPP5R5vlxNnMPFyXSN5qCIzASu6Uojb582qF5mYCrQ94P2qNiLwV6ZScohDNK-lt_ZqcCYO6bY5H");'></div>
+<div class="w-full aspect-square bg-blue-100 dark:bg-blue-900/20 flex items-center justify-center rounded-lg border-2 border-dashed border-blue-200 dark:border-blue-800">
+<span class="material-symbols-outlined text-blue-500 text-7xl">sentiment_dissatisfied</span>
+</div>
+</div>
+<div class="flex items-center justify-between">
+<div>
+<h3 class="text-2xl font-bold text-slate-900 dark:text-white">Sad</h3>
+<p class="text-slate-500 dark:text-slate-400 text-sm">Frowning mouth, heavy eyes</p>
+</div>
+<button class="size-14 bg-primary text-white rounded-full flex items-center justify-center hover:scale-105 transition-transform shadow-lg">
+<span class="material-symbols-outlined text-3xl">volume_up</span>
+</button>
+</div>
+<div class="bg-background-light dark:bg-background-dark p-4 rounded-lg mt-2 border border-slate-100 dark:border-slate-800">
+<p class="text-slate-700 dark:text-slate-300 font-medium italic">"I feel sad when I lose my favorite toy."</p>
+</div>
+<button class="w-full py-3 bg-primary/10 text-primary font-bold rounded-lg border-2 border-primary/20 hover:bg-primary hover:text-white transition-all">
+                                How does this face feel?
+                            </button>
+</div>
+<!-- Emotion Card: Angry -->
+<div class="flex flex-col gap-4 p-6 rounded-xl border-4 border-white dark:border-slate-900 bg-white dark:bg-slate-900 shadow-md hover:border-primary transition-all group">
+<div class="grid grid-cols-2 gap-4">
+<div class="w-full aspect-square bg-cover bg-center rounded-lg shadow-inner" data-alt="Real photo of a child looking angry" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDdvaDju2qF90n45KsZmh-jeBtMtSqwuoMQ1IIOQTAGUJKqTokLNFZIXmQJgdEfRggXyZi_cWB_bEvlXHJhMBs7JHnUoXQzKNHSUH6Suoh4W_L9dAUMbutZql_e8AliTQ_waEMjVIPjTDPSG6AG4SfWm_wch66imTUBMW6E2nxby9NyvMV-ydhAe37yV-PnIAQ9c8NvPEGSxNgB2Q0bDh9rcu_B679Z77zHOjhCitw-NTKX8CRAxNlgjOwUe1kVsjt5JCKUZF6RHwQM");'></div>
+<div class="w-full aspect-square bg-red-100 dark:bg-red-900/20 flex items-center justify-center rounded-lg border-2 border-dashed border-red-200 dark:border-red-800">
+<span class="material-symbols-outlined text-red-500 text-7xl">sentiment_very_dissatisfied</span>
+</div>
+</div>
+<div class="flex items-center justify-between">
+<div>
+<h3 class="text-2xl font-bold text-slate-900 dark:text-white">Angry</h3>
+<p class="text-slate-500 dark:text-slate-400 text-sm">Lowered eyebrows, tight lips</p>
+</div>
+<button class="size-14 bg-primary text-white rounded-full flex items-center justify-center hover:scale-105 transition-transform shadow-lg">
+<span class="material-symbols-outlined text-3xl">volume_up</span>
+</button>
+</div>
+<div class="bg-background-light dark:bg-background-dark p-4 rounded-lg mt-2 border border-slate-100 dark:border-slate-800">
+<p class="text-slate-700 dark:text-slate-300 font-medium italic">"I feel angry when things are not fair."</p>
+</div>
+<button class="w-full py-3 bg-primary/10 text-primary font-bold rounded-lg border-2 border-primary/20 hover:bg-primary hover:text-white transition-all">
+                                How does this face feel?
+                            </button>
+</div>
+<!-- Emotion Card: Confused -->
+<div class="flex flex-col gap-4 p-6 rounded-xl border-4 border-white dark:border-slate-900 bg-white dark:bg-slate-900 shadow-md hover:border-primary transition-all group">
+<div class="grid grid-cols-2 gap-4">
+<div class="w-full aspect-square bg-cover bg-center rounded-lg shadow-inner" data-alt="Real photo of a child looking confused" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCGttbRylXWHWmPB9q-zOgahIK8VT6fnG5gXei4aGb5CsXVfbRe14TgAuwA3YkBww2wXy9u3_fpfb9lYMA_ZBoxdCKm03ZY2R73ITKrjLRQmoPOq8-iSyatmvJH80rAR9KRGOVUkLzfkb-HMR1dTQVcNnxMmp8XHSFZ6lXp-xNQMM_wOIGPajyiJrps8Hs7ahlrBShmWef9y-EIL4M8tHzzo4lRpuAj06wyLMJEYzPh_QQNiz391Lu5f9VGDWlzLb-pSm10-qusmJ-T");'></div>
+<div class="w-full aspect-square bg-purple-100 dark:bg-purple-900/20 flex items-center justify-center rounded-lg border-2 border-dashed border-purple-200 dark:border-purple-800">
+<span class="material-symbols-outlined text-purple-500 text-7xl">question_mark</span>
+</div>
+</div>
+<div class="flex items-center justify-between">
+<div>
+<h3 class="text-2xl font-bold text-slate-900 dark:text-white">Confused</h3>
+<p class="text-slate-500 dark:text-slate-400 text-sm">Scrunched nose, tilted head</p>
+</div>
+<button class="size-14 bg-primary text-white rounded-full flex items-center justify-center hover:scale-105 transition-transform shadow-lg">
+<span class="material-symbols-outlined text-3xl">volume_up</span>
+</button>
+</div>
+<div class="bg-background-light dark:bg-background-dark p-4 rounded-lg mt-2 border border-slate-100 dark:border-slate-800">
+<p class="text-slate-700 dark:text-slate-300 font-medium italic">"I feel confused when I don't understand."</p>
+</div>
+<button class="w-full py-3 bg-primary/10 text-primary font-bold rounded-lg border-2 border-primary/20 hover:bg-primary hover:text-white transition-all">
+                                How does this face feel?
+                            </button>
+</div>
+</div>
+<!-- TextGrid: Quick Interaction Hints -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 p-4">
+<div class="flex flex-1 gap-4 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 flex-col items-center text-center">
+<div class="text-primary bg-primary/10 p-3 rounded-full">
+<span class="material-symbols-outlined text-3xl">hearing</span>
+</div>
+<div class="flex flex-col gap-1">
+<h2 class="text-slate-900 dark:text-white text-base font-bold leading-tight">Listen</h2>
+<p class="text-slate-500 dark:text-slate-400 text-sm font-normal">Click the green button to hear the name.</p>
+</div>
+</div>
+<div class="flex flex-1 gap-4 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 flex-col items-center text-center">
+<div class="text-primary bg-primary/10 p-3 rounded-full">
+<span class="material-symbols-outlined text-3xl">visibility</span>
+</div>
+<div class="flex flex-col gap-1">
+<h2 class="text-slate-900 dark:text-white text-base font-bold leading-tight">Observe</h2>
+<p class="text-slate-500 dark:text-slate-400 text-sm font-normal">Look at the eyebrows and the mouth.</p>
+</div>
+</div>
+<div class="flex flex-1 gap-4 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 flex-col items-center text-center">
+<div class="text-primary bg-primary/10 p-3 rounded-full">
+<span class="material-symbols-outlined text-3xl">draw</span>
+</div>
+<div class="flex flex-col gap-1">
+<h2 class="text-slate-900 dark:text-white text-base font-bold leading-tight">Compare</h2>
+<p class="text-slate-500 dark:text-slate-400 text-sm font-normal">See the photo and the drawing together.</p>
+</div>
+</div>
+<div class="flex flex-1 gap-4 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 flex-col items-center text-center">
+<div class="text-primary bg-primary/10 p-3 rounded-full">
+<span class="material-symbols-outlined text-3xl">star</span>
+</div>
+<div class="flex flex-col gap-1">
+<h2 class="text-slate-900 dark:text-white text-base font-bold leading-tight">Mastery</h2>
+<p class="text-slate-500 dark:text-slate-400 text-sm font-normal">Complete all four to earn a star!</p>
+</div>
+</div>
+</div>
+<!-- Action Footer -->
+<div class="flex justify-center p-8">
+<button class="flex items-center gap-3 px-12 py-5 bg-primary text-slate-900 text-xl font-black rounded-full shadow-xl hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-3xl">play_circle</span>
+                            Start Practice Quiz
+                        </button>
+</div>
+</div>
+</main>
+<footer class="px-40 py-10 border-t border-slate-200 dark:border-slate-800 flex flex-col items-center gap-4 bg-white dark:bg-background-dark/30">
+<div class="flex gap-6">
+<a class="text-slate-400 hover:text-primary" href="#"><span class="material-symbols-outlined">help</span></a>
+<a class="text-slate-400 hover:text-primary" href="#"><span class="material-symbols-outlined">info</span></a>
+<a class="text-slate-400 hover:text-primary" href="#"><span class="material-symbols-outlined">security</span></a>
+</div>
+<p class="text-slate-400 text-sm">© 2024 Emotion Recognition Gallery - Supporting neurodiverse learning.</p>
+</footer>
+</div>
+</div>
+</body></html>

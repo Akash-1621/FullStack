@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Accessibility &amp; Sensory Settings</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#13ec5b",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#102216",
+                    },
+                    fontFamily: {
+                        "display": ["Lexend"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-[#111813] dark:text-white min-h-screen">
+<div class="layout-container flex flex-col">
+<!-- Top Navigation -->
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-[#dbe6df] dark:border-[#2a3a2e] px-10 py-3 bg-white dark:bg-[#102216]">
+<div class="flex items-center gap-4 text-[#111813] dark:text-white">
+<div class="size-8 bg-primary rounded-lg flex items-center justify-center">
+<span class="material-symbols-outlined text-white">psychology</span>
+</div>
+<h2 class="text-[#111813] dark:text-white text-lg font-bold leading-tight tracking-[-0.015em]">Social Learning Lab</h2>
+</div>
+<div class="flex flex-1 justify-end gap-8">
+<div class="flex items-center gap-9">
+<a class="text-[#111813] dark:text-gray-300 text-sm font-medium leading-normal" href="#">Lessons</a>
+<a class="text-[#111813] dark:text-gray-300 text-sm font-medium leading-normal" href="#">Activities</a>
+<a class="text-[#111813] dark:text-primary text-sm font-bold leading-normal border-b-2 border-primary" href="#">Settings</a>
+</div>
+<div class="flex gap-2">
+<button class="flex items-center justify-center rounded-xl h-10 bg-[#f0f4f2] dark:bg-[#1a2e21] text-[#111813] dark:text-white px-3">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10 border-2 border-primary" data-alt="Student profile avatar smiling" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCYHBeb7anapX0XIVYIO5-_3XBvr0qZXlsacCTq2qtsDvim_AdDiP1hlyRfUYCKFeeOSACTjvwUa7E5OA_J6yCh7UUigZ5EzppeHO8keczzvF3SpQB3h9AcRgtevZfgNsK_YjSN60g0QmSvzc0pGiDrZ40bc_Rr49v1yO5f3l__plvnXfPErbDEIqaTziNu-T9vO24Zq3LaqQ68V5lxteQY1vdMPZ1A1XcM8CT0RcHnTnUWnYDxQM8rsBmXDgZe39l-rY0uLVp0e8is");'></div>
+</div>
+</div>
+</header>
+<main class="flex-1 max-w-[1200px] mx-auto w-full px-6 py-8">
+<!-- Page Heading -->
+<div class="flex flex-wrap justify-between items-end gap-3 pb-8">
+<div class="flex flex-col gap-2">
+<p class="text-[#111813] dark:text-white text-4xl font-black leading-tight tracking-[-0.033em]">My Comfort Settings</p>
+<p class="text-[#61896f] dark:text-gray-400 text-lg font-normal">Adjust the screen and sounds to help you learn best.</p>
+</div>
+<button class="bg-[#f0f4f2] dark:bg-[#1a2e21] text-[#111813] dark:text-white font-bold py-2 px-6 rounded-xl flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">restart_alt</span>
+                    Reset to Default
+                </button>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+<!-- Left Column: Controls -->
+<div class="lg:col-span-7 flex flex-col gap-6">
+<!-- Audio Section -->
+<div class="bg-white dark:bg-[#1a2e21] rounded-xl p-6 border border-[#dbe6df] dark:border-[#2a3a2e]">
+<div class="flex items-center gap-3 mb-6">
+<span class="material-symbols-outlined text-primary text-3xl">volume_up</span>
+<h2 class="text-xl font-bold">Audio &amp; Sounds</h2>
+</div>
+<div class="flex flex-col gap-4">
+<!-- Toggle 1 -->
+<div class="flex items-center justify-between p-4 bg-background-light dark:bg-[#102216] rounded-lg">
+<div class="flex flex-col">
+<p class="font-bold text-lg">Voiceovers</p>
+<p class="text-[#61896f] text-sm">Hear the lessons read out loud.</p>
+</div>
+<label class="relative flex h-[36px] w-[64px] cursor-pointer items-center rounded-full border-none bg-gray-300 dark:bg-gray-700 p-1 has-[:checked]:justify-end has-[:checked]:bg-primary transition-all">
+<div class="h-full aspect-square rounded-full bg-white shadow-md"></div>
+<input checked="" class="invisible absolute" type="checkbox"/>
+</label>
+</div>
+<!-- Toggle 2 -->
+<div class="flex items-center justify-between p-4 bg-background-light dark:bg-[#102216] rounded-lg">
+<div class="flex flex-col">
+<p class="font-bold text-lg">Background Music</p>
+<p class="text-[#61896f] text-sm">Calming music while you study.</p>
+</div>
+<label class="relative flex h-[36px] w-[64px] cursor-pointer items-center rounded-full border-none bg-gray-300 dark:bg-gray-700 p-1 has-[:checked]:justify-end has-[:checked]:bg-primary transition-all">
+<div class="h-full aspect-square rounded-full bg-white shadow-md"></div>
+<input class="invisible absolute" type="checkbox"/>
+</label>
+</div>
+</div>
+</div>
+<!-- Visual Section -->
+<div class="bg-white dark:bg-[#1a2e21] rounded-xl p-6 border border-[#dbe6df] dark:border-[#2a3a2e]">
+<div class="flex items-center gap-3 mb-6">
+<span class="material-symbols-outlined text-primary text-3xl">visibility</span>
+<h2 class="text-xl font-bold">Visual Comfort</h2>
+</div>
+<div class="flex flex-col gap-6">
+<!-- Animation Speed Slider -->
+<div class="flex flex-col gap-3">
+<div class="flex justify-between items-center">
+<p class="font-bold">Animation Speed</p>
+<span class="text-sm px-2 py-1 bg-primary/20 text-[#111813] dark:text-white rounded">Slow &amp; Gentle</span>
+</div>
+<div class="flex items-center gap-4 px-2">
+<span class="material-symbols-outlined text-gray-400">egg</span>
+<input class="flex-1 h-3 bg-gray-200 dark:bg-gray-700 rounded-lg appearance-none cursor-pointer accent-primary" max="3" min="1" type="range" value="1"/>
+<span class="material-symbols-outlined text-gray-400">bolt</span>
+</div>
+</div>
+<!-- Font Size Selector -->
+<div class="flex flex-col gap-3">
+<p class="font-bold">Text Size</p>
+<div class="flex gap-4">
+<button class="flex-1 py-3 border-2 border-gray-200 dark:border-gray-700 rounded-lg font-medium hover:border-primary">A</button>
+<button class="flex-1 py-3 border-2 border-primary rounded-lg font-bold text-lg bg-primary/10">A</button>
+<button class="flex-1 py-3 border-2 border-gray-200 dark:border-gray-700 rounded-lg font-black text-2xl hover:border-primary">A</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Themes Section -->
+<div class="bg-white dark:bg-[#1a2e21] rounded-xl p-6 border border-[#dbe6df] dark:border-[#2a3a2e]">
+<div class="flex items-center gap-3 mb-6">
+<span class="material-symbols-outlined text-primary text-3xl">palette</span>
+<h2 class="text-xl font-bold">Color Themes</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+<!-- Theme Card 1 -->
+<div class="cursor-pointer border-2 border-primary rounded-xl p-4 flex flex-col items-center gap-3 bg-primary/5">
+<div class="w-full h-12 rounded bg-white border border-gray-200 flex overflow-hidden">
+<div class="w-1/3 bg-primary"></div>
+<div class="w-2/3 bg-white"></div>
+</div>
+<span class="font-bold">Standard</span>
+</div>
+<!-- Theme Card 2 -->
+<div class="cursor-pointer border-2 border-transparent hover:border-gray-300 dark:hover:border-gray-600 rounded-xl p-4 flex flex-col items-center gap-3 bg-background-light dark:bg-[#102216]">
+<div class="w-full h-12 rounded bg-[#e8ecef] border border-gray-300 flex overflow-hidden">
+<div class="w-1/3 bg-[#718096]"></div>
+<div class="w-2/3 bg-[#edf2f7]"></div>
+</div>
+<span class="font-medium text-[#61896f]">Low-Stimulus</span>
+</div>
+<!-- Theme Card 3 -->
+<div class="cursor-pointer border-2 border-transparent hover:border-gray-300 dark:hover:border-gray-600 rounded-xl p-4 flex flex-col items-center gap-3 bg-background-light dark:bg-[#102216]">
+<div class="w-full h-12 rounded bg-black border border-white flex overflow-hidden">
+<div class="w-1/2 bg-black"></div>
+<div class="w-1/2 bg-yellow-400"></div>
+</div>
+<span class="font-medium text-[#61896f]">High Contrast</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Column: Preview -->
+<div class="lg:col-span-5">
+<div class="sticky top-8 bg-white dark:bg-[#1a2e21] rounded-xl border border-[#dbe6df] dark:border-[#2a3a2e] overflow-hidden shadow-xl">
+<div class="bg-[#f0f4f2] dark:bg-[#2a3a2e] px-4 py-3 flex items-center justify-between border-b border-[#dbe6df] dark:border-[#2a3a2e]">
+<span class="text-sm font-bold uppercase tracking-wider text-[#61896f] dark:text-gray-400">Live Preview</span>
+<div class="flex gap-1">
+<div class="size-2 rounded-full bg-red-400"></div>
+<div class="size-2 rounded-full bg-yellow-400"></div>
+<div class="size-2 rounded-full bg-green-400"></div>
+</div>
+</div>
+<div class="p-8 flex flex-col items-center gap-6">
+<!-- Preview Character -->
+<div class="relative w-48 h-48 bg-primary/20 rounded-full flex items-center justify-center border-4 border-primary">
+<span class="material-symbols-outlined text-primary text-7xl">person_pin_circle</span>
+<div class="absolute -bottom-2 -right-2 bg-white dark:bg-[#102216] p-2 rounded-lg shadow-md">
+<span class="material-symbols-outlined text-primary">waving_hand</span>
+</div>
+</div>
+<!-- Preview Text -->
+<div class="text-center space-y-4">
+<h3 class="text-2xl font-bold">Meet Alex!</h3>
+<p class="text-xl leading-relaxed text-[#111813] dark:text-gray-200">
+                                    "When I wave my hand like this, it means I am saying hello to you!"
+                                </p>
+</div>
+<!-- Interactive Button Preview -->
+<button class="mt-4 bg-primary text-white font-black py-4 px-8 rounded-full text-lg shadow-lg shadow-primary/30 flex items-center gap-3">
+<span class="material-symbols-outlined">play_circle</span>
+                                Practice Now
+                            </button>
+</div>
+<div class="bg-primary/5 p-4 text-center border-t border-[#dbe6df] dark:border-[#2a3a2e]">
+<p class="text-sm font-medium italic text-[#61896f] dark:text-gray-400">The preview updates as you change settings.</p>
+</div>
+</div>
+<div class="mt-6 flex justify-center">
+<button class="bg-primary text-[#111813] font-black text-xl py-4 px-12 rounded-xl shadow-xl hover:scale-105 transition-transform">
+                            Save &amp; Return to Lesson
+                        </button>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer Footer -->
+<footer class="mt-12 py-8 bg-white dark:bg-[#102216] border-t border-[#dbe6df] dark:border-[#2a3a2e]">
+<div class="max-w-[1200px] mx-auto px-6 flex justify-between items-center">
+<p class="text-[#61896f] text-sm">© 2024 Social Learning Lab. All sensory settings are auto-saved.</p>
+<div class="flex gap-6">
+<a class="text-sm font-medium text-[#111813] dark:text-gray-400 hover:text-primary" href="#">Help Center</a>
+<a class="text-sm font-medium text-[#111813] dark:text-gray-400 hover:text-primary" href="#">Parent Dashboard</a>
+</div>
+</div>
+</footer>
+</div>
+</body></html>

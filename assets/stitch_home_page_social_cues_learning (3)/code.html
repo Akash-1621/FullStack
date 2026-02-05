@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Personal Space &amp; Eye Contact | Social Learning Lab</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#13ec5b",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#102216",
+                    },
+                    fontFamily: {
+                        "display": ["Lexend", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Lexend', sans-serif; }
+        .bubble-glow {
+            box-shadow: 0 0 20px rgba(19, 236, 91, 0.4);
+            border: 3px solid #13ec5b;
+        }
+        .target-dot {
+            width: 12px;
+            height: 12px;
+            background: #13ec5b;
+            border-radius: 50%;
+            position: absolute;
+            cursor: pointer;
+            box-shadow: 0 0 0 4px rgba(19, 236, 91, 0.2);
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark min-h-screen">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<!-- Top Navigation Bar -->
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-b-[#f0f4f2] px-10 py-3 bg-white dark:bg-background-dark">
+<div class="flex items-center gap-4 text-[#111813] dark:text-white">
+<div class="text-primary">
+<span class="material-symbols-outlined text-3xl">bubble_chart</span>
+</div>
+<h2 class="text-lg font-bold leading-tight tracking-[-0.015em]">Social Learning Lab</h2>
+</div>
+<div class="flex flex-1 justify-end gap-8">
+<div class="hidden md:flex items-center gap-9">
+<a class="text-[#111813] dark:text-gray-200 text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">My Bubble</a>
+<a class="text-[#111813] dark:text-gray-200 text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">Eye Contact</a>
+<a class="text-[#111813] dark:text-gray-200 text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">Body Language</a>
+</div>
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-10 px-4 bg-primary text-[#111813] text-sm font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">Practice Now</span>
+</button>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10 border-2 border-primary" data-alt="Avatar of a smiling child user" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuApSJ5kvXLd63DPLEmdqETrUoy7huHEbVqoD_JGnOS3WB4n80SYp_l45MtJC8zBdAvzUnhFm6Dbe0j9dAd5B2XMWapWeX7LNT-zgwFRsa6WXLEob9wzeBGoNuL-rWOKJwPI9bZtj2qyfS8YxF23nVH2Bfn092q8WgyAjw6vZ5EelRJ5S02cWlXxRAov4eNMLYy170ZTVEOxp-zth_MYLPTkR4ZJXY7ju41mrRqj8UP8WoCEL0Z82alsSAX1dk_COVM4ctPxETFIlpQn");'></div>
+</div>
+</header>
+<main class="px-4 md:px-40 flex flex-1 justify-center py-5">
+<div class="layout-content-container flex flex-col max-w-[1200px] flex-1">
+<!-- Breadcrumbs -->
+<div class="flex flex-wrap gap-2 p-4">
+<a class="text-[#61896f] text-base font-medium leading-normal" href="#">Social Skills</a>
+<span class="text-[#61896f] text-base font-medium leading-normal">/</span>
+<span class="text-[#111813] dark:text-white text-base font-medium leading-normal">The Safety Bubble</span>
+</div>
+<!-- Page Heading -->
+<div class="flex flex-wrap justify-between gap-3 p-4">
+<div class="flex min-w-72 flex-col gap-3">
+<h1 class="text-[#111813] dark:text-white text-4xl font-black leading-tight tracking-[-0.033em]">Personal Space &amp; Eye Contact</h1>
+<p class="text-[#61896f] dark:text-gray-400 text-lg font-normal leading-normal">Learn how to find your "Safe Zone" and where to look when talking.</p>
+</div>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-8 p-4">
+<!-- Left Column: Personal Space -->
+<div class="flex flex-col gap-4">
+<h2 class="text-[#111813] dark:text-white text-[22px] font-bold leading-tight tracking-[-0.015em] pb-1">The Safety Bubble</h2>
+<div class="p-6 rounded-2xl bg-white dark:bg-gray-900 shadow-sm border border-gray-100 dark:border-gray-800 flex flex-col items-center">
+<div class="relative w-full h-[300px] flex items-center justify-center bg-gray-50 dark:bg-gray-800 rounded-xl overflow-hidden">
+<!-- Main Character with Bubble -->
+<div class="relative flex flex-col items-center">
+<div class="w-32 h-32 bg-primary/20 rounded-full flex items-center justify-center bubble-glow">
+<div class="w-16 h-16 bg-center bg-no-repeat bg-contain" data-alt="A friendly illustrated cartoon character" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCT6bOZ1i6kMtSUN5c05zcM1BsflfDAeSrTj4-ofamdApvalIbB8z-pZKaxehd-5UAx4gKJ5ymlZlkSdN8zl8RMZJsznRvi9IxrUwWjWZTY_kDVX_PzuzfC1-MnIQSmXSu4OLECmunIThOL1Ms2icRgCzMq56WvRiexseCbNpZINZlen1mjswaiWa8LrDltfqi602pEj9Q6Pp-Dtw74ue6NOR-ureaJ1z4W6RktojdAqme-kJIZAxcnlwCu_VX9GTmEJvki_yWsgIvC");'></div>
+</div>
+<p class="mt-3 font-bold text-primary">This is You</p>
+</div>
+<!-- Other Character (Simulated Distance) -->
+<div class="absolute right-12 flex flex-col items-center opacity-60">
+<div class="w-16 h-16 bg-center bg-no-repeat bg-contain" data-alt="A secondary friendly cartoon character" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCZBS0CdmzQuur3o2pPwvoVx518MR_YmQs-5xQMfiEwmpI2C_oG_Do0NsXPnDXPWespr6fpZDQziy-YE0i8dP0Ydd56kmak34Jm4JmLbZn4lmhnUIgFntnQqfz8aNQFgN6RW9BoYJ4RgJQJQTa8dXQHOKmt6sXmiMCQRgW_Zf2bgk3QxwCA-km5IVOoed6kMgxZ87llOtXjyVE_-7Qrnq8Y3r60vV6HvrTbi88HZtQn6kahM5OL5mSClurRMbHA9pf9G3LnUWMICf5y");'></div>
+<p class="text-sm font-medium text-gray-500">Friend</p>
+</div>
+</div>
+<!-- Controls -->
+<div class="w-full mt-6 space-y-4">
+<div class="flex items-center justify-between">
+<span class="text-sm font-semibold text-gray-600 dark:text-gray-300 uppercase tracking-wider">Distance Control</span>
+<span class="px-3 py-1 bg-primary/10 text-primary rounded-full text-xs font-bold">SAFE DISTANCE</span>
+</div>
+<input class="w-full h-2 bg-gray-200 rounded-lg appearance-none cursor-pointer accent-primary" max="100" min="1" type="range" value="70"/>
+<div class="flex justify-between text-xs text-gray-400 font-medium">
+<span>TOO CLOSE</span>
+<span>JUST RIGHT</span>
+<span>FAR AWAY</span>
+</div>
+</div>
+</div>
+<!-- Info Card -->
+<div class="flex flex-col items-stretch justify-start rounded-xl shadow-[0_0_4px_rgba(0,0,0,0.1)] bg-white dark:bg-gray-900 p-4 border-l-4 border-primary">
+<div class="flex items-center gap-3 mb-2">
+<span class="material-symbols-outlined text-primary">info</span>
+<p class="text-[#111813] dark:text-white text-lg font-bold leading-tight">What is a Bubble?</p>
+</div>
+<p class="text-[#61896f] dark:text-gray-300 text-base font-normal leading-normal">
+                                    Imagine an invisible bubble around you. When the bubble is <b>Green</b>, you have enough space to feel comfortable!
+                                </p>
+</div>
+</div>
+<!-- Right Column: Eye Contact -->
+<div class="flex flex-col gap-4">
+<h2 class="text-[#111813] dark:text-white text-[22px] font-bold leading-tight tracking-[-0.015em] pb-1">Where to Look</h2>
+<div class="p-6 rounded-2xl bg-white dark:bg-gray-900 shadow-sm border border-gray-100 dark:border-gray-800 flex flex-col items-center">
+<p class="text-sm text-center text-gray-500 mb-4">Click the <span class="text-primary font-bold">Green Dots</span> to see where it's safe to look!</p>
+<div class="relative w-64 h-64 bg-gray-100 dark:bg-gray-800 rounded-full overflow-hidden border-4 border-white dark:border-gray-700">
+<div class="w-full h-full bg-center bg-no-repeat bg-cover" data-alt="Portrait of a friendly person smiling" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDkzmjhNMGvkIWED5cQToBDrxphZre8RkD0XZbRk2MOwupUd6L0rIDcFL-4wVxbPMgpjmyqWGj3qkiBC_iMRIhohW21b2mnHT-3LNCSgGUp-777WATc-n5cwsKodqVopwZedFy-RJbICVq63VAI5ezsKQvbZA4fj29yxnxL-CUGU3dFssEfLkRg9DLxOHxaSF9_1qvSrm3FqOuQmCjIMAUgsvlzrraex3b15CBflYr0PFBGYUYeWZ2Z7Pd8hG_rxltmfVIuqlbr3rDx");'></div>
+<!-- Alternative Target Points -->
+<div class="target-dot" style="top: 35%; left: 50%; transform: translateX(-50%);" title="Forehead"></div>
+<div class="target-dot" style="top: 50%; left: 50%; transform: translateX(-50%);" title="Bridge of Nose"></div>
+<div class="target-dot" style="top: 45%; left: 30%;" title="Ear"></div>
+<div class="target-dot" style="top: 45%; right: 30%;" title="Ear"></div>
+</div>
+<div class="grid grid-cols-2 gap-3 mt-6 w-full">
+<button class="flex items-center gap-2 p-3 rounded-xl bg-primary/10 text-primary-700 border border-primary/20">
+<span class="material-symbols-outlined">visibility_off</span>
+<span class="text-xs font-bold uppercase">No Pressure</span>
+</button>
+<button class="flex items-center gap-2 p-3 rounded-xl bg-primary text-white">
+<span class="material-symbols-outlined">done_all</span>
+<span class="text-xs font-bold uppercase">Great Job</span>
+</button>
+</div>
+</div>
+<!-- Alternative Tips Card -->
+<div class="p-4 rounded-xl shadow-[0_0_4px_rgba(0,0,0,0.1)] bg-white dark:bg-gray-900">
+<p class="text-[#111813] dark:text-white text-lg font-bold leading-tight mb-3">Instead of looking at eyes...</p>
+<ul class="space-y-3">
+<li class="flex items-center gap-3 text-sm text-[#61896f] dark:text-gray-300">
+<span class="material-symbols-outlined text-primary text-lg">check_circle</span>
+                                        Look at the space between the eyebrows
+                                    </li>
+<li class="flex items-center gap-3 text-sm text-[#61896f] dark:text-gray-300">
+<span class="material-symbols-outlined text-primary text-lg">check_circle</span>
+                                        Look at the tip of the nose
+                                    </li>
+<li class="flex items-center gap-3 text-sm text-[#61896f] dark:text-gray-300">
+<span class="material-symbols-outlined text-primary text-lg">check_circle</span>
+                                        It's okay to look away for short breaks!
+                                    </li>
+</ul>
+</div>
+</div>
+</div>
+<!-- Bottom CTA Section -->
+<div class="p-4 mt-4">
+<div class="bg-primary/5 dark:bg-primary/10 rounded-2xl p-8 flex flex-col md:flex-row items-center justify-between gap-6 border border-primary/20">
+<div class="flex-1">
+<h3 class="text-2xl font-bold text-[#111813] dark:text-white mb-2">Ready to practice with a friend?</h3>
+<p class="text-[#61896f] dark:text-gray-300">Try our interactive webcam exercise to see your own Safety Bubble in real-time.</p>
+</div>
+<div class="flex gap-4">
+<button class="flex min-w-[160px] cursor-pointer items-center justify-center rounded-xl h-12 px-6 bg-primary text-[#111813] text-base font-bold transition-transform hover:scale-105">
+                                    Start Practice
+                                </button>
+<button class="flex min-w-[160px] cursor-pointer items-center justify-center rounded-xl h-12 px-6 bg-white dark:bg-gray-800 text-[#111813] dark:text-white text-base font-bold border border-gray-200 dark:border-gray-700">
+                                    Watch Video
+                                </button>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="mt-auto px-10 py-8 border-t border-gray-100 dark:border-gray-800 flex justify-between items-center bg-white dark:bg-background-dark">
+<div class="flex items-center gap-2 text-gray-400">
+<span class="material-symbols-outlined">shield_person</span>
+<span class="text-xs font-medium">Safe Learning Environment</span>
+</div>
+<div class="flex gap-6">
+<a class="text-xs text-gray-400 hover:text-primary" href="#">Parent Guide</a>
+<a class="text-xs text-gray-400 hover:text-primary" href="#">Privacy Policy</a>
+<a class="text-xs text-gray-400 hover:text-primary" href="#">Help Center</a>
+</div>
+</footer>
+</div>
+</div>
+</body></html>

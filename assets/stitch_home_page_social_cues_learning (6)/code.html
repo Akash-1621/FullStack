@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Video &amp; Animation Learning</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#13ec5b",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#102216",
+                    },
+                    fontFamily: {
+                        "display": ["Lexend", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Lexend', sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark min-h-screen text-[#111813] dark:text-white transition-colors duration-300">
+<div class="layout-container flex h-full grow flex-col">
+<!-- Top Navigation -->
+<header class="flex items-center justify-between border-b border-solid border-[#e0eadd] dark:border-[#2a3a2e] px-10 py-4 bg-white dark:bg-[#162a1c]">
+<div class="flex items-center gap-4">
+<div class="size-8 text-primary">
+<svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_6_535)">
+<path clip-rule="evenodd" d="M47.2426 24L24 47.2426L0.757355 24L24 0.757355L47.2426 24ZM12.2426 21H35.7574L24 9.24264L12.2426 21Z" fill="currentColor" fill-rule="evenodd"></path>
+</g>
+<defs><clippath id="clip0_6_535"><rect fill="white" height="48" width="48"></rect></clippath></defs>
+</svg>
+</div>
+<h2 class="text-xl font-bold tracking-tight">SocialSkills Learn</h2>
+</div>
+<div class="flex items-center gap-8">
+<nav class="hidden md:flex items-center gap-9">
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">My Lessons</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Progress</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Settings</a>
+</nav>
+<button class="flex items-center justify-center rounded-xl h-10 w-10 bg-primary/10 text-primary dark:bg-primary/20">
+<span class="material-symbols-outlined">person</span>
+</button>
+</div>
+</header>
+<main class="flex-1 flex flex-col items-center justify-center py-10 px-4 md:px-40">
+<div class="max-w-[1000px] w-full space-y-8">
+<!-- Headline Section -->
+<div class="text-center space-y-2">
+<h1 class="text-[#111813] dark:text-white text-4xl md:text-5xl font-bold tracking-tight">Learning the 'Happy' Face</h1>
+<p class="text-[#61896f] dark:text-[#a3c2ad] text-lg">Watch how eyes and mouth change when someone is happy.</p>
+</div>
+<!-- Video Player Container -->
+<div class="bg-white dark:bg-[#162a1c] p-4 md:p-8 rounded-[2rem] shadow-xl border-4 border-primary/20">
+<!-- Segmented Toggle (Real vs Animated) -->
+<div class="flex justify-center mb-6">
+<div class="flex h-12 w-full max-w-[500px] items-center justify-center rounded-xl bg-background-light dark:bg-[#0d1a11] p-1.5">
+<label class="flex cursor-pointer h-full grow items-center justify-center rounded-lg px-4 transition-all has-[:checked]:bg-white dark:has-[:checked]:bg-[#1a3322] has-[:checked]:shadow-md text-[#61896f] has-[:checked]:text-primary font-bold">
+<span class="flex items-center gap-2"><span class="material-symbols-outlined text-sm">person</span> Real-Life</span>
+<input checked="" class="invisible w-0" name="view-mode" type="radio" value="real"/>
+</label>
+<label class="flex cursor-pointer h-full grow items-center justify-center rounded-lg px-4 transition-all has-[:checked]:bg-white dark:has-[:checked]:bg-[#1a3322] has-[:checked]:shadow-md text-[#61896f] has-[:checked]:text-primary font-bold">
+<span class="flex items-center gap-2"><span class="material-symbols-outlined text-sm">smart_toy</span> Animated</span>
+<input class="invisible w-0" name="view-mode" type="radio" value="animated"/>
+</label>
+</div>
+</div>
+<!-- Media Player -->
+<div class="relative group">
+<div class="relative flex items-center justify-center bg-black aspect-video rounded-2xl overflow-hidden shadow-2xl" data-alt="A friendly person smiling widely showing happiness" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDFVegFiTeTJ6oFMyUDg3r6fWoMVVAKgbVCUyhkqKugYJBuMBaBb4BvBJldrGO4jrkNwYWm4RJCPeNhM2QP7b3qgoTiSEw6a_r1H5qsOxGrv2LAL3puyCav8WtQY9vPM92LGf7FDUkhdLVLBqgAEGH4lT07mQPP22OVKpDOSCcsiSpJDe5eOCIxPOHs-uLtaw3GqXAvLEj2mKl9JdhHyXJiavMYIQXmxprhqZt4TONYm6PborJGGQnY8JEMbLiItAYMYRDQ7J_tuPzA"); background-size: cover; background-position: center;'>
+<!-- Large Centered Play Button (Visible on hover or pause) -->
+<button class="z-10 flex shrink-0 items-center justify-center rounded-full size-24 bg-primary text-white shadow-lg hover:scale-105 transition-transform">
+<span class="material-symbols-outlined !text-5xl">play_arrow</span>
+</button>
+<!-- Video Overlay / Captions Area -->
+<div class="absolute bottom-16 left-0 right-0 px-10">
+<div class="bg-black/60 backdrop-blur-md rounded-xl p-4 text-center border border-white/10">
+<p class="text-white text-2xl font-medium">"A happy face has a big smile and crinkly eyes."</p>
+</div>
+</div>
+<!-- Simplified Bottom Bar -->
+<div class="absolute inset-x-0 bottom-0 px-6 py-4 bg-gradient-to-t from-black/80 to-transparent">
+<div class="flex flex-col gap-2">
+<div class="flex h-3 items-center justify-center gap-1">
+<div class="h-2 w-1/3 rounded-full bg-primary shadow-[0_0_10px_rgba(19,236,91,0.5)]"></div>
+<div class="relative">
+<div class="size-5 rounded-full bg-white border-4 border-primary shadow-lg"></div>
+</div>
+<div class="h-2 flex-1 rounded-full bg-white/30"></div>
+</div>
+<div class="flex items-center justify-between px-1">
+<p class="text-white text-sm font-bold">0:08</p>
+<p class="text-white text-sm font-bold">0:25</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Primary Controls -->
+<div class="flex justify-center mt-8">
+<div class="flex flex-1 gap-6 flex-wrap px-4 max-w-[600px] justify-center">
+<button class="flex min-w-[160px] cursor-pointer items-center justify-center gap-3 rounded-2xl h-16 px-8 bg-primary text-[#111813] text-xl font-black shadow-lg hover:brightness-105 active:scale-95 transition-all">
+<span class="material-symbols-outlined !text-3xl">replay</span>
+<span>REPLAY</span>
+</button>
+<button class="flex min-w-[160px] cursor-pointer items-center justify-center gap-3 rounded-2xl h-16 px-8 bg-[#f0f4f2] dark:bg-[#2a3a2e] text-[#111813] dark:text-white text-xl font-black shadow-md hover:bg-[#e2e8e5] dark:hover:bg-[#354a3a] active:scale-95 transition-all">
+<span class="material-symbols-outlined !text-3xl">pause</span>
+<span>PAUSE</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Next Lesson Suggestion (Minimalist) -->
+<div class="flex flex-col items-center gap-4 py-6">
+<p class="text-[#61896f] font-semibold uppercase tracking-widest text-sm">Up Next</p>
+<div class="flex items-center gap-4 bg-white dark:bg-[#162a1c] p-3 pr-6 rounded-2xl shadow-sm border border-black/5 dark:border-white/5 cursor-pointer hover:border-primary transition-colors">
+<div class="w-20 h-14 bg-gray-200 dark:bg-gray-800 rounded-lg overflow-hidden" data-alt="A person waving their hand as a greeting" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAI-W5v572RqH9MQ-LSFgz6gCo_nf5W5CMi2_xrbmuSgJoOVbhlQY_rshzjYoJFZvz1gXt7UmEzxJYBBwIIZkVwX0NBjmdgHhK2P5AHd04YAHtdmXbLoxNXfdO537hq94x-Ro1VRkskZzdMBA7zgCRudR82C7C20Bt8Jd5c2OnfNjPSIxf7FNOA4JrxGGVD02tgBpTJqH3ac_QDmViPeE_ElanQuZvUaZpLzKa_5Jlo5qeJj405nuYi7jPoz8SQcrJ-dJR1eUs2bm9v'); background-size: cover;">
+</div>
+<div class="flex flex-col">
+<span class="font-bold">Waving 'Hello'</span>
+<span class="text-sm text-[#61896f]">Lesson 2 of 10</span>
+</div>
+<span class="material-symbols-outlined text-primary ml-4">arrow_forward</span>
+</div>
+</div>
+</div>
+</main>
+<!-- Success Toast (Always visible for positive reinforcement) -->
+<div class="fixed bottom-8 right-8 bg-primary text-[#111813] px-6 py-4 rounded-2xl shadow-2xl flex items-center gap-4 font-bold animate-bounce">
+<div class="bg-white/30 rounded-full p-1">
+<span class="material-symbols-outlined">stars</span>
+</div>
+<span>You're doing great, Alex!</span>
+</div>
+</div>
+</body></html>
