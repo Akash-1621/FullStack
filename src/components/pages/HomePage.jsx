@@ -28,6 +28,13 @@ const HomePage = () => {
       description: 'Fun games to test what you have learned today!',
       color: 'purple'
     },
+    { 
+      path: '/math-game', 
+      icon: '🦁', 
+      title: 'Feed the Friend',
+      description: 'Help the hungry animals by counting their food!',
+      color: 'green'
+    },
   ];
 
   const handleTileClick = (tile) => {
@@ -142,6 +149,7 @@ const HomePage = () => {
         <div className="footer-content">
           <p className="footer-text">© 2024 Social Cues Learning. Created for calm learning.</p>
           <div className="footer-links">
+            <button className="footer-link" onClick={() => navigate('/product-description')}>About Project</button>
             <button className="footer-link">Privacy Policy</button>
             <button className="footer-link">Contact Support</button>
           </div>

@@ -16,6 +16,9 @@ const Navbar = () => {
       <Link to="/" className="nav-home-btn">
         🏠 Home
       </Link>
+      <Link to="/product-description" className="nav-home-btn" style={{marginLeft: '10px'}}>
+        ℹ️ About Project
+      </Link>
       <div className="nav-controls">
         <button 
           className="control-btn"

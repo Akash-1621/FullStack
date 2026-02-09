@@ -11,6 +11,8 @@ import VideosPage from './components/pages/VideosPage';
 import SettingsPage from './components/pages/SettingsPage';
 import DashboardPage from './components/pages/DashboardPage';
 import HelpPage from './components/pages/HelpPage';
+import MathGame from './components/pages/MathGame';
+import ProductDescriptionPage from './components/pages/ProductDescriptionPage';
 import './App.css';
 
 function App() {
@@ -30,6 +32,8 @@ function App() {
             <Route path="/settings" element={<SettingsPage />} />
             <Route path="/dashboard" element={<DashboardPage />} />
             <Route path="/help" element={<HelpPage />} />
+            <Route path="/math-game" element={<MathGame />} />
+            <Route path="/product-description" element={<ProductDescriptionPage />} />
           </Routes>
         </div>
       </Router>
