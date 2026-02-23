@@ -1,0 +1,244 @@
+.jumble-game-container {
+  min-height: 100vh;
+  background: var(--bg-color);
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.jumble-back-btn {
+  align-self: flex-start;
+  background: var(--card-bg);
+  border: 2px solid var(--border-color);
+  border-radius: 0.75rem;
+  padding: 0.6rem 1.2rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--text-color);
+  cursor: pointer;
+  transition: all 0.2s;
+  margin-bottom: 1.5rem;
+}
+
+.jumble-back-btn:hover {
+  border-color: var(--primary-color);
+}
+
+.jumble-game-header {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.jumble-game-header h1 {
+  font-size: 2.25rem;
+  font-weight: 900;
+  color: var(--text-color);
+  margin: 0 0 0.5rem;
+}
+
+.jumble-score {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #8b5cf6;
+}
+
+/* Level selector */
+.level-selector {
+  display: flex;
+  gap: 0.75rem;
+  margin-bottom: 2rem;
+}
+
+.level-btn {
+  background: var(--card-bg);
+  border: 2px solid var(--border-color);
+  border-radius: 0.75rem;
+  padding: 0.5rem 1.25rem;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--text-color);
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.level-btn.active {
+  border-color: #8b5cf6;
+  background: rgba(139, 92, 246, 0.1);
+  color: #8b5cf6;
+}
+
+.level-btn:hover {
+  border-color: #8b5cf6;
+}
+
+/* Answer slots */
+.answer-slots {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.answer-slot {
+  width: 52px;
+  height: 52px;
+  border-radius: 0.75rem;
+  border: 3px dashed var(--border-color);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: var(--text-secondary);
+  transition: all 0.3s;
+}
+
+.answer-slot.filled {
+  border: 3px solid #22c55e;
+  background: rgba(34, 197, 94, 0.1);
+  color: #16a34a;
+  animation: slotPop 0.3s ease;
+}
+
+@keyframes slotPop {
+  0% { transform: scale(0.8); }
+  50% { transform: scale(1.15); }
+  100% { transform: scale(1); }
+}
+
+/* Message */
+.jumble-message {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--text-color);
+  text-align: center;
+  margin-bottom: 2rem;
+  min-height: 2rem;
+  transition: all 0.3s;
+}
+
+.jumble-message.success {
+  color: #16a34a;
+  font-size: 1.5rem;
+  animation: successBounce 0.5s ease;
+}
+
+@keyframes successBounce {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.1); }
+  100% { transform: scale(1); }
+}
+
+/* Jumbled tiles */
+.jumble-tiles {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-bottom: 2rem;
+  max-width: 560px;
+}
+
+.jumble-tile {
+  width: 72px;
+  height: 72px;
+  border-radius: 1rem;
+  border: 3px solid var(--border-color);
+  background: var(--card-bg);
+  font-size: 1.75rem;
+  font-weight: 900;
+  color: var(--text-color);
+  cursor: pointer;
+  transition: all 0.25s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.jumble-tile:hover:not(.used) {
+  border-color: #8b5cf6;
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(139, 92, 246, 0.2);
+}
+
+.jumble-tile:active:not(.used) {
+  transform: scale(0.92);
+}
+
+.jumble-tile.used {
+  opacity: 0.25;
+  cursor: not-allowed;
+  transform: scale(0.9);
+}
+
+.jumble-tile.wrong-shake {
+  animation: shakeTile 0.5s ease;
+  border-color: #ef4444;
+}
+
+@keyframes shakeTile {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-6px); }
+  40% { transform: translateX(6px); }
+  60% { transform: translateX(-4px); }
+  80% { transform: translateX(4px); }
+}
+
+/* Actions */
+.jumble-actions {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+.next-round-btn {
+  background: linear-gradient(135deg, #8b5cf6, #a78bfa);
+  color: white;
+  border: none;
+  border-radius: 0.75rem;
+  padding: 0.75rem 1.75rem;
+  font-size: 1.05rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s;
+  box-shadow: 0 4px 12px rgba(139, 92, 246, 0.3);
+}
+
+.next-round-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(139, 92, 246, 0.4);
+}
+
+.reset-btn {
+  background: var(--card-bg);
+  border: 2px solid var(--border-color);
+  border-radius: 0.75rem;
+  padding: 0.75rem 1.5rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--text-color);
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.reset-btn:hover {
+  border-color: var(--primary-color);
+}
+
+@media (max-width: 500px) {
+  .jumble-tile {
+    width: 56px;
+    height: 56px;
+    font-size: 1.4rem;
+  }
+  .answer-slot {
+    width: 40px;
+    height: 40px;
+    font-size: 1.1rem;
+  }
+  .jumble-tiles {
+    gap: 0.75rem;
+  }
+}

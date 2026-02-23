@@ -1,0 +1,163 @@
+.counting-game-container {
+  min-height: 100vh;
+  background: var(--bg-color);
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.counting-back-btn {
+  align-self: flex-start;
+  background: var(--card-bg);
+  border: 2px solid var(--border-color);
+  border-radius: 0.75rem;
+  padding: 0.6rem 1.2rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--text-color);
+  cursor: pointer;
+  transition: all 0.2s;
+  margin-bottom: 1.5rem;
+}
+
+.counting-back-btn:hover {
+  border-color: var(--primary-color);
+}
+
+.counting-game-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.counting-game-header h1 {
+  font-size: 2.25rem;
+  font-weight: 900;
+  color: var(--text-color);
+  margin: 0 0 0.5rem;
+}
+
+.counting-score {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #eab308;
+}
+
+/* Stars display */
+.stars-display-area {
+  background: var(--card-bg);
+  border: 3px solid var(--border-color);
+  border-radius: 1.5rem;
+  padding: 2.5rem 3rem;
+  text-align: center;
+  margin-bottom: 2.5rem;
+  min-width: 320px;
+  transition: all 0.3s;
+}
+
+.stars-display-area.stars-correct {
+  border-color: #22c55e;
+  box-shadow: 0 0 20px rgba(34, 197, 94, 0.25);
+}
+
+.stars-display-area.stars-wrong {
+  animation: shakeStars 0.5s ease;
+  border-color: #ef4444;
+}
+
+@keyframes shakeStars {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-8px); }
+  40% { transform: translateX(8px); }
+  60% { transform: translateX(-6px); }
+  80% { transform: translateX(6px); }
+}
+
+.stars-cloud {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+  min-height: 80px;
+  align-items: center;
+}
+
+.counting-star {
+  font-size: 3rem;
+  animation: twinkle 2s ease-in-out infinite;
+  display: inline-block;
+}
+
+.counting-star.star-0 { animation-delay: 0s; }
+.counting-star.star-1 { animation-delay: 0.2s; }
+.counting-star.star-2 { animation-delay: 0.4s; }
+.counting-star.star-3 { animation-delay: 0.6s; }
+.counting-star.star-4 { animation-delay: 0.8s; }
+.counting-star.star-5 { animation-delay: 1.0s; }
+.counting-star.star-6 { animation-delay: 1.2s; }
+.counting-star.star-7 { animation-delay: 1.4s; }
+
+@keyframes twinkle {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.15); opacity: 0.85; }
+}
+
+.counting-message {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--text-color);
+  margin: 0;
+}
+
+/* Options */
+.counting-options {
+  display: flex;
+  gap: 1.5rem;
+  justify-content: center;
+}
+
+.counting-option-btn {
+  background: var(--card-bg);
+  border: 3px solid var(--border-color);
+  border-radius: 1.25rem;
+  padding: 1.5rem 2.5rem;
+  cursor: pointer;
+  transition: all 0.25s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.counting-option-btn:hover {
+  border-color: #eab308;
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(234, 179, 8, 0.2);
+}
+
+.counting-option-btn:active {
+  transform: scale(0.95);
+}
+
+.counting-number {
+  font-size: 2.5rem;
+  font-weight: 900;
+  color: var(--text-color);
+}
+
+@media (max-width: 500px) {
+  .stars-display-area {
+    padding: 2rem;
+    min-width: unset;
+    width: 100%;
+  }
+  .counting-star {
+    font-size: 2.25rem;
+  }
+  .counting-option-btn {
+    padding: 1.25rem 2rem;
+  }
+  .counting-number {
+    font-size: 2rem;
+  }
+}

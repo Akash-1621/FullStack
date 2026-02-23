@@ -80,8 +80,8 @@ const MathGame = () => {
 
   return (
     <div className="math-game-container">
-      <button className="back-button" onClick={() => navigate('/')}>
-        ← Back
+      <button className="back-button" onClick={() => navigate('/math-game')}>
+        ← Back to Games
       </button>
 
       <div className="game-header">

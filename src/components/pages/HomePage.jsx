@@ -1,38 +1,38 @@
-import { useNavigate } from 'react-router-dom';
-import { useAccessibility } from '../../contexts/AccessibilityContext';
-import './HomePage.css';
+import { useNavigate } from "react-router-dom";
+import { useAccessibility } from "../../contexts/AccessibilityContext";
+import "./HomePage.css";
 
 const HomePage = () => {
   const navigate = useNavigate();
   const { settings, updateSetting, playAudio } = useAccessibility();
 
   const navigationTiles = [
-    { 
-      path: '/emotions', 
-      icon: '😊', 
-      title: 'Emotions',
-      description: 'Learn how people feel by looking at their faces.',
-      color: 'blue'
+    {
+      path: "/emotions",
+      icon: "😊",
+      title: "Emotions",
+      description: "Learn how people feel by looking at their faces.",
+      color: "blue",
     },
-    { 
-      path: '/body-language', 
-      icon: '✋', 
-      title: 'Gestures',
-      description: 'Understanding waves, pointing, and body language.',
-      color: 'orange'
+    {
+      path: "/body-language",
+      icon: "✋",
+      title: "Gestures",
+      description: "Understanding waves, pointing, and body language.",
+      color: "orange",
     },
-    { 
-      path: '/practice', 
-      icon: '🎮', 
-      title: 'Practice',
-      description: 'Fun games to test what you have learned today!',
-      color: 'purple'
+    {
+      path: "/practice",
+      icon: "🎮",
+      title: "Practice",
+      description: "Fun games to test what you have learned today!",
+      color: "purple",
     },
     { 
       path: '/math-game', 
-      icon: '🦁', 
-      title: 'Feed the Friend',
-      description: 'Help the hungry animals by counting their food!',
+      icon: '🎮', 
+      title: 'Fun Games',
+      description: 'Play fun games like Feed the Friend, Find the Shape, and more!',
       color: 'green'
     },
   ];
@@ -43,8 +43,8 @@ const HomePage = () => {
   };
 
   const toggleDarkMode = () => {
-    const newTheme = settings.colorTheme === 'light' ? 'dark' : 'light';
-    updateSetting('colorTheme', newTheme);
+    const newTheme = settings.colorTheme === "light" ? "dark" : "light";
+    updateSetting("colorTheme", newTheme);
   };
 
   return (
@@ -53,12 +53,20 @@ const HomePage = () => {
       <header className="top-navbar">
         <div className="nav-content">
           <div className="logo-section">
-            <img src={`${import.meta.env.BASE_URL}images/logo.svg`} alt="Social Cues Learning Logo" className="logo-icon" />
+            <img
+              src={`${import.meta.env.BASE_URL}images/logo.svg`}
+              alt="Social Cues Learning Logo"
+              className="logo-icon"
+            />
             <h2 className="site-title">Social Cues Learning</h2>
           </div>
           <div className="nav-links">
-            <button onClick={() => navigate('/help')} className="nav-link">Parent Guide</button>
-            <button onClick={() => navigate('/help')} className="nav-link">Help</button>
+            <button onClick={() => navigate("/help")} className="nav-link">
+              Parent Guide
+            </button>
+            <button onClick={() => navigate("/help")} className="nav-link">
+              Help
+            </button>
             <div className="avatar-circle"></div>
           </div>
         </div>
@@ -75,21 +83,30 @@ const HomePage = () => {
               </div>
               <span className="acc-label">Contrast</span>
             </button>
-            <button 
+            <button
               className="acc-action-btn"
-              onClick={() => updateSetting('fontSize', settings.fontSize === 'large' ? 'medium' : 'large')}
+              onClick={() =>
+                updateSetting(
+                  "fontSize",
+                  settings.fontSize === "large" ? "medium" : "large",
+                )
+              }
             >
               <div className="acc-icon-circle">
                 <span className="acc-icon">Tt</span>
               </div>
               <span className="acc-label">Text Size</span>
             </button>
-            <button 
+            <button
               className="acc-action-btn"
-              onClick={() => updateSetting('audioEnabled', !settings.audioEnabled)}
+              onClick={() =>
+                updateSetting("audioEnabled", !settings.audioEnabled)
+              }
             >
               <div className="acc-icon-circle">
-                <span className="acc-icon">{settings.audioEnabled ? '🔊' : '🔇'}</span>
+                <span className="acc-icon">
+                  {settings.audioEnabled ? "🔊" : "🔇"}
+                </span>
               </div>
               <span className="acc-label">Sound</span>
             </button>
@@ -98,16 +115,23 @@ const HomePage = () => {
           {/* Hero Section */}
           <div className="hero-section">
             <div className="hero-image">
-              <img src={`${import.meta.env.BASE_URL}images/hero-children.svg`} alt="Illustration of diverse children learning social skills together" />
+              <img
+                src={`${import.meta.env.BASE_URL}images/hero-children.svg`}
+                alt="Illustration of diverse children learning social skills together"
+              />
             </div>
             <div className="hero-content">
               <h1 className="hero-title">
                 Hello! Let's learn about feelings today.
               </h1>
               <p className="hero-subtitle">
-                Welcome to Social Cues Learning. Pick a topic to start your journey. We'll go at your pace!
+                Welcome to Social Cues Learning. Pick a topic to start your
+                journey. We'll go at your pace!
               </p>
-              <button className="cta-button" onClick={() => playAudio('Start Learning')}>
+              <button
+                className="cta-button"
+                onClick={() => playAudio("Start Learning")}
+              >
                 START LEARNING
               </button>
             </div>
@@ -147,12 +171,7 @@ const HomePage = () => {
       {/* Footer */}
       <footer className="home-footer">
         <div className="footer-content">
-          <p className="footer-text">© 2024 Social Cues Learning. Created for calm learning.</p>
-          <div className="footer-links">
-            <button className="footer-link" onClick={() => navigate('/product-description')}>About Project</button>
-            <button className="footer-link">Privacy Policy</button>
-            <button className="footer-link">Contact Support</button>
-          </div>
+          <p className="footer-text">Created for calm learning.</p>
         </div>
       </footer>
     </div>
